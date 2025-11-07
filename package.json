@@ -1,0 +1,21 @@
+{
+  "name": "premium-portfolio",
+  "version": "1.0.0",
+  "description": "A stunning animated portfolio website",
+  "type": "module",
+  "scripts": {
+    "build": "echo 'Building premium portfolio site'",
+    "dev": "python -m http.server 8000"
+  },
+  "keywords": [
+    "portfolio",
+    "animated",
+    "premium",
+    "vercel"
+  ],
+  "author": "Alex Chen",
+  "license": "MIT",
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
